@@ -1,0 +1,27 @@
+Following are the available endpoints:
+* `POST /api/user/token/`
+* `POST /api/user/token/refresh/`
+* `POST /api/user/register/`
+* `POST /api/user/login/`
+* `POST /api/user/logout/`
+* `GET /api/user/profile/`
+* `PATCH /api/user/profile/`
+* `POST /api/user/password-reset/`
+* `POST /api/user/password-reset-confirm/`
+* `POST /api/user/follow/`
+* `POST /api/user/unfollow/`
+* `GET /api/post/`
+* `POST /api/post/`
+* `GET /api/post/{pid}/`
+* `PATCH /api/post/{pid}/`
+* `DELETE /api/post/{pid}/`
+* `GET /api/post/user/{uid}/`
+* `GET /api/post/{pid}/comment/`
+* `POST /api/post/{pid}/comment/`
+* `GET /api/post/{pid}/comment/{cid}/`
+* `PATCH /api/post/{pid}/comment/{cid}/`
+* `DELETE /api/post/{pid}/comment/{cid}/`
+* `GET /api/post/{pid}/like/`
+* `POST /api/post/{pid}/like/`
+* `GET /api/post/{pid}/like/{lid}/`
+* `DELETE /api/post/{pid}/like/{lid}/`
